@@ -109,20 +109,20 @@ export const certificateGroups = [
 ];
 
 export const listProyek = [
-  {
+  /*  {
     id: 1,
     gambar: `${BASE_URL}assets/proyek/proyek1.webp`,
     nama: "",
     desk: "",
     tools: ["", "", "", ""],
     dad: "200",
-  },
+  },*/
   {
     id: 2,
     gambar: `${BASE_URL}assets/proyek/proyek2.webp`,
     nama: "Website Umkm Desa Japanan",
     desk: "Website UMKM Desa Japanan sebagai media informasi dan promosi usaha.",
-    tools: ["", "", "", "", "", ""],
+    /*tools: ["", "", "", "", "", ""],*/
     dad: "300",
   },
   {
@@ -130,7 +130,7 @@ export const listProyek = [
     gambar: `${BASE_URL}assets/proyek/proyek3.webp`,
     nama: "Website umkm mamayo",
     desk: "Website UMKM Mamayo untuk memperkenalkan usaha dan informasi produknya kepada pelanggan.",
-    tools: ["", "", "", ""],
+    /*tools: ["", "", "", ""],*/
     dad: "400",
   },
   {
@@ -138,7 +138,7 @@ export const listProyek = [
     gambar: `${BASE_URL}assets/proyek/proyek4.webp`,
     nama: "Sistem pendaftaran siswa baru",
     desk: "Sistem pendaftaran siswa baru untuk menyampaikan informasi penerimaan dan memudahkan calon siswa mendaftar secara online.",
-    tools: ["", "", "", ""],
+    /*tools: ["", "", "", ""],*/
     dad: "500",
   },
   {
@@ -146,7 +146,7 @@ export const listProyek = [
     gambar: `${BASE_URL}assets/proyek/proyek5.webp`,
     nama: "Sistem Informasi Yayasan Panti Asuhan Harapan Ibu",
     desk: "Sistem informasi untuk menyajikan profil dan kegiatan Yayasan Panti Asuhan Harapan Ibu.",
-    tools: ["", "", "", ""],
+    /*tools: ["", "", "", ""],*/
     dad: "600",
   },
   {
@@ -154,7 +154,7 @@ export const listProyek = [
     gambar: `${BASE_URL}assets/proyek/proyek6.webp`,
     nama: "Sistem e-antivirus",
     desk: "Sistem e-antivirus sebagai informasi pencatatan ruang server.",
-    tools: ["", "", ""],
+    /*tools: ["", "", ""],*/
     dad: "700",
   },
 ];
