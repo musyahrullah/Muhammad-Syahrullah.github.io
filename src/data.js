@@ -122,7 +122,7 @@ export const listProyek = [
     gambar: `${BASE_URL}assets/proyek/proyek2.webp`,
     nama: "Website Umkm Desa Japanan",
     desk: "Website UMKM Desa Japanan sebagai media informasi dan promosi usaha.",
-    //tools: ["", "", "", "", "", ""],
+    //tools: [],
     dad: "300",
   },
   {
