@@ -9,18 +9,6 @@ const getCurrentPage = () => {
   return pageNames.includes(page) ? page : "beranda";
 };
 
-const ArrowIcon = () => (
-  <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" className="h-5 w-5">
-    <path
-      d="M5 12h14M13 6l6 6-6 6"
-      stroke="currentColor"
-      strokeWidth="2"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-    />
-  </svg>
-);
-
 const skillGroups = [
   {
     title: "Web Development",
@@ -162,16 +150,6 @@ function App() {
                     >
                       Download CV
                     </a>
-                    <button
-                      type="button"
-                      onClick={() => navigate("tentang")}
-                      className="group inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-sm font-semibold text-zinc-200 transition hover:border-violet-400/50 hover:text-violet-200"
-                    >
-                      Baca CV
-                      <span className="transition group-hover:translate-x-1">
-                        <ArrowIcon />
-                      </span>
-                    </button>
                   </div>
                 </div>
 
