@@ -126,7 +126,7 @@ function App() {
   return (
     <>
       <Navbar onNavigate={navigate} currentPage={currentPage} />
-      <main className="overflow-hidden pl-16 transition-[padding] duration-300 md:pl-[var(--sidebar-width,7rem)]">
+      <main className="overflow-hidden pt-16 transition-[padding] duration-300 md:pl-[var(--sidebar-width,7rem)] md:pt-0">
         <div key={currentPage} className="page-slide-in">
           {currentPage === "beranda" && (
             <section id="beranda" className="relative min-h-screen pt-28">
@@ -467,7 +467,7 @@ function App() {
                           {proyek.desk}
                         </p>
                         <div className="mt-5 flex flex-wrap gap-2">
-                          {proyek.tools.map((tool) => (
+                          {proyek.tools?.filter(Boolean).map((tool) => (
                             <span
                               key={tool}
                               className="rounded-full border border-white/8 bg-white/5 px-3 py-1.5 text-xs text-zinc-300"

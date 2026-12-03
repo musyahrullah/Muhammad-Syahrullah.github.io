@@ -76,12 +76,12 @@ const Navbar = ({ onNavigate, currentPage }) => {
 
   return (
     <nav
-      className={`fixed inset-y-0 left-0 z-50 border-r border-white/10 transition-all duration-300 ${
-        menuOpen ? "w-56" : "w-16"
-      } md:w-28 ${
+      className={`fixed left-0 right-0 top-0 z-50 border-b border-white/10 transition-colors duration-300 md:inset-y-0 md:right-auto md:border-b-0 md:border-r ${
+        menuOpen ? "h-auto" : "h-16"
+      } md:h-auto md:w-28 ${
         hasScrolled
           ? "bg-zinc-950/95 shadow-lg shadow-black/10 backdrop-blur-xl md:shadow-none"
-          : "bg-zinc-950/75 backdrop-blur-xl md:bg-transparent"
+          : "bg-zinc-950/90 backdrop-blur-xl md:bg-transparent"
       }`}
     >
       {menuOpen && (
@@ -92,25 +92,21 @@ const Navbar = ({ onNavigate, currentPage }) => {
           aria-label="Tutup navigasi"
         />
       )}
-      <div className="flex h-full flex-col items-center px-1 py-4 md:px-3">
+      <div className="relative z-50 flex h-16 items-center justify-between px-4 py-2 md:h-full md:flex-col md:justify-start md:px-3 md:py-4">
         <a
           href="#beranda"
           onClick={(event) => {
             event.preventDefault();
             onNavigate("beranda");
           }}
-          className="absolute inset-x-0 top-5 flex justify-center leading-none md:top-7"
+          className="flex justify-center leading-none md:absolute md:inset-x-0 md:top-7"
           aria-label="Kembali ke beranda"
         >
           <span className="group inline-flex h-11 max-w-full items-baseline justify-center whitespace-nowrap select-none md:h-12">
             <span className="font-serif text-2xl font-semibold italic leading-none text-white drop-shadow-[0_2px_10px_rgba(255,255,255,0.25)] transition-transform duration-300 group-hover:scale-105 md:text-4xl">
               S
             </span>
-            <span
-              className={`ml-0.5 font-serif text-sm font-medium italic tracking-[0.08em] text-zinc-200 drop-shadow-[0_1px_6px_rgba(255,255,255,0.12)] transition-colors duration-300 group-hover:text-violet-200 md:inline md:text-base ${
-                menuOpen ? "inline" : "hidden"
-              }`}
-            >
+            <span className="ml-0.5 font-serif text-sm font-medium italic tracking-[0.08em] text-zinc-200 drop-shadow-[0_1px_6px_rgba(255,255,255,0.12)] transition-colors duration-300 group-hover:text-violet-200 md:text-base">
               yahrul
             </span>
           </span>
@@ -118,7 +114,7 @@ const Navbar = ({ onNavigate, currentPage }) => {
 
         <button
           type="button"
-          className="mt-20 flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 transition hover:bg-white/10 md:hidden"
+          className="flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/5 transition hover:bg-white/10 md:hidden"
           onClick={() => setMenuOpen((open) => !open)}
           aria-expanded={menuOpen}
           aria-label={menuOpen ? "Tutup navigasi" : "Buka navigasi"}
@@ -130,7 +126,11 @@ const Navbar = ({ onNavigate, currentPage }) => {
           </span>
         </button>
 
-        <ul className="my-auto flex w-full flex-col gap-2">
+        <ul
+          className={`absolute left-0 right-0 top-full z-50 flex w-full flex-col gap-2 border-b border-white/10 bg-zinc-950/95 p-3 shadow-lg shadow-black/10 backdrop-blur-xl md:static md:my-auto md:w-full md:gap-2 md:border-0 md:bg-transparent md:p-0 md:shadow-none md:backdrop-blur-none ${
+            menuOpen ? "flex" : "hidden"
+          } md:flex`}
+        >
           {links.map((link) => (
             <li key={link.href}>
               <a
