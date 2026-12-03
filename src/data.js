@@ -109,6 +109,7 @@ export const certificateGroups = [
 ];
 
 export const listProyek = [
+<<<<<<< HEAD
   /*  {
     id: 1,
     gambar: `${BASE_URL}assets/proyek/proyek1.webp`,
@@ -117,12 +118,26 @@ export const listProyek = [
     tools: ["", "", "", ""],
     dad: "200",
   },*/
+=======
+  //{
+   // id: 1,
+   // gambar: `${BASE_URL}assets/proyek/proyek1.webp`,
+   // nama: "",
+   // desk: "",
+   // tools: ["", "", "", ""],
+   // dad: "200",
+ // },
+>>>>>>> b49bacbc2fdacbb754ebb376aed7b77218489770
   {
     id: 2,
     gambar: `${BASE_URL}assets/proyek/proyek2.webp`,
     nama: "Website Umkm Desa Japanan",
     desk: "Website UMKM Desa Japanan sebagai media informasi dan promosi usaha.",
+<<<<<<< HEAD
     /*tools: ["", "", "", "", "", ""],*/
+=======
+    //tools: [],
+>>>>>>> b49bacbc2fdacbb754ebb376aed7b77218489770
     dad: "300",
   },
   {
@@ -130,7 +145,11 @@ export const listProyek = [
     gambar: `${BASE_URL}assets/proyek/proyek3.webp`,
     nama: "Website umkm mamayo",
     desk: "Website UMKM Mamayo untuk memperkenalkan usaha dan informasi produknya kepada pelanggan.",
+<<<<<<< HEAD
     /*tools: ["", "", "", ""],*/
+=======
+    //tools: ["", "", "", ""],
+>>>>>>> b49bacbc2fdacbb754ebb376aed7b77218489770
     dad: "400",
   },
   {
@@ -138,7 +157,11 @@ export const listProyek = [
     gambar: `${BASE_URL}assets/proyek/proyek4.webp`,
     nama: "Sistem pendaftaran siswa baru",
     desk: "Sistem pendaftaran siswa baru untuk menyampaikan informasi penerimaan dan memudahkan calon siswa mendaftar secara online.",
+<<<<<<< HEAD
     /*tools: ["", "", "", ""],*/
+=======
+    //tools: ["", "", "", ""],
+>>>>>>> b49bacbc2fdacbb754ebb376aed7b77218489770
     dad: "500",
   },
   {
