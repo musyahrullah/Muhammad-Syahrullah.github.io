@@ -109,14 +109,14 @@ export const certificateGroups = [
 ];
 
 export const listProyek = [
-  {
-    id: 1,
-    gambar: `${BASE_URL}assets/proyek/proyek1.webp`,
-    nama: "",
-    desk: "",
-    tools: ["", "", "", ""],
-    dad: "200",
-  },
+  //{
+   // id: 1,
+   // gambar: `${BASE_URL}assets/proyek/proyek1.webp`,
+   // nama: "",
+   // desk: "",
+   // tools: ["", "", "", ""],
+   // dad: "200",
+ // },
   {
     id: 2,
     gambar: `${BASE_URL}assets/proyek/proyek2.webp`,
