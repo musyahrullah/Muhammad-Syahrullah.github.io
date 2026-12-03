@@ -36,17 +36,19 @@ const skillGroups = [
   },
 ];
 
+const BASE_URL = import.meta.env.BASE_URL;
+
 const certificateGroups = [
   {
     id: "kompetensi",
     title: "Sertifikat Kompetensi",
     certificates: [
       {
-        src: "/assets/sertifikat1.jpg",
+        src: `${BASE_URL}assets/sertifikat1.jpg`,
         title: "Junior Network Administrator",
       },
       {
-        src: "/assets/sertifikat2.jpg",
+        src: `${BASE_URL}assets/sertifikat2.jpg`,
         title: "Teknisi Komputer Muda",
       },
     ],
@@ -153,16 +155,23 @@ function App() {
                   </p>
                   <div className="mt-9 flex flex-wrap gap-4">
                     <a
-                      href="/assets/CV-Muhammad%20Syahrullah_smn.pdf"
+                      href={`${import.meta.env.BASE_URL}assets/CV-Muhammad%20Syahrullah_smn.pdf`}
                       target="_blank"
-                      rel="noreferrer"
-                      className="group inline-flex items-center gap-2 rounded-xl bg-violet-500 px-5 py-3.5 font-semibold text-white transition hover:-translate-y-1 hover:bg-violet-400"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2 rounded-full bg-violet-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-violet-400"
+                    >
+                      Download CV
+                    </a>
+                    <button
+                      type="button"
+                      onClick={() => navigate("tentang")}
+                      className="group inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-3 text-sm font-semibold text-zinc-200 transition hover:border-violet-400/50 hover:text-violet-200"
                     >
                       Baca CV
                       <span className="transition group-hover:translate-x-1">
                         <ArrowIcon />
                       </span>
-                    </a>
+                    </button>
                   </div>
                 </div>
 
@@ -523,22 +532,24 @@ function App() {
                   >
                     {activeCertificateGroup.certificates.length > 0 ? (
                       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
-                        {activeCertificateGroup.certificates.map((certificate) => (
-                          <a
-                            key={certificate.src}
-                            href={certificate.src}
-                            target="_blank"
-                            rel="noreferrer"
-                            aria-label={`Buka ${certificate.title} ukuran penuh`}
-                            className="group block overflow-hidden rounded-xl transition duration-300 hover:-translate-y-1"
-                          >
-                            <img
-                              src={certificate.src}
-                              alt={certificate.title}
-                              className="aspect-square w-full rounded-xl border border-white/10 bg-zinc-950/30 p-2 object-contain transition duration-300 group-hover:border-violet-400/40"
-                            />
-                          </a>
-                        ))}
+                        {activeCertificateGroup.certificates.map(
+                          (certificate) => (
+                            <a
+                              key={certificate.src}
+                              href={certificate.src}
+                              target="_blank"
+                              rel="noreferrer"
+                              aria-label={`Buka ${certificate.title} ukuran penuh`}
+                              className="group block overflow-hidden rounded-xl transition duration-300 hover:-translate-y-1"
+                            >
+                              <img
+                                src={certificate.src}
+                                alt={certificate.title}
+                                className="aspect-square w-full rounded-xl border border-white/10 bg-zinc-950/30 p-2 object-contain transition duration-300 group-hover:border-violet-400/40"
+                              />
+                            </a>
+                          ),
+                        )}
                       </div>
                     ) : (
                       <p className="rounded-2xl border border-dashed border-white/10 bg-white/[0.025] px-5 py-6 text-sm text-zinc-400">
