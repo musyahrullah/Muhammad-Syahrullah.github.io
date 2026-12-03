@@ -155,7 +155,7 @@ function App() {
                   </p>
                   <div className="mt-9 flex flex-wrap gap-4">
                     <a
-                      href={`${import.meta.env.BASE_URL}assets/CV-Muhammad%20Syahrullah_smn.pdf`}
+                      href={`${import.meta.env.BASE_URL}assets/CV-Muhammad-Syahrullah_smn.pdf`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 rounded-full bg-violet-500 px-5 py-3 text-sm font-semibold text-white transition hover:bg-violet-400"
