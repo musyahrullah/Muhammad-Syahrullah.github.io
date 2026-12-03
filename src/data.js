@@ -1,114 +1,117 @@
-import HeroImage from "/assets/syahrul.jpg";
+const BASE_URL = import.meta.env.BASE_URL;
 
 const Image = {
-  HeroImage,
+  HeroImage: `${BASE_URL}assets/syahrul.jpg`,
 };
 
 export default Image;
 
-import Tools1 from "/assets/tools/vscode.png";
-import Tools2 from "/assets/tools/reactjs.png";
-import Tools3 from "/assets/tools/nextjs.png";
-import Tools4 from "/assets/tools/tailwind.png";
-import Tools5 from "/assets/tools/bootstrap.png";
-import Tools6 from "/assets/tools/js.png";
-import Tools7 from "/assets/tools/nodejs.png";
-import Tools8 from "/assets/tools/github.png";
-import Tools9 from "/assets/tools/ai.png";
-import Tools10 from "/assets/tools/canva.png";
-import Tools11 from "/assets/tools/figma.png";
-
 export const listTools = [
   {
     id: 1,
-    gambar: Tools1,
+    gambar: `${BASE_URL}assets/tools/vscode.png`,
     nama: "Visual Studio Code",
     ket: "Code Editor",
     dad: "100",
   },
   {
     id: 2,
-    gambar: Tools2,
+    gambar: `${BASE_URL}assets/tools/reactjs.png`,
     nama: "React JS",
     ket: "Framework",
     dad: "200",
   },
   {
     id: 3,
-    gambar: Tools3,
+    gambar: `${BASE_URL}assets/tools/nextjs.png`,
     nama: "Next JS",
     ket: "Framework",
     dad: "300",
   },
   {
     id: 4,
-    gambar: Tools4,
+    gambar: `${BASE_URL}assets/tools/tailwind.png`,
     nama: "Tailwind CSS",
     ket: "Framework",
     dad: "400",
   },
   {
     id: 5,
-    gambar: Tools5,
+    gambar: `${BASE_URL}assets/tools/bootstrap.png`,
     nama: "Bootstrap",
     ket: "Framework",
     dad: "500",
   },
   {
     id: 6,
-    gambar: Tools6,
+    gambar: `${BASE_URL}assets/tools/js.png`,
     nama: "Javascript",
     ket: "Language",
     dad: "600",
   },
   {
     id: 7,
-    gambar: Tools7,
+    gambar: `${BASE_URL}assets/tools/nodejs.png`,
     nama: "Node JS",
     ket: "Javascript Runtime",
     dad: "700",
   },
   {
     id: 8,
-    gambar: Tools8,
+    gambar: `${BASE_URL}assets/tools/github.png`,
     nama: "Github",
     ket: "Repository",
     dad: "800",
   },
   {
     id: 9,
-    gambar: Tools9,
+    gambar: `${BASE_URL}assets/tools/ai.png`,
     nama: "Adobe Illustrator",
     ket: "Design App",
     dad: "900",
   },
   {
     id: 10,
-    gambar: Tools10,
+    gambar: `${BASE_URL}assets/tools/canva.png`,
     nama: "Canva",
     ket: "Design App",
     dad: "1000",
   },
   {
     id: 11,
-    gambar: Tools11,
+    gambar: `${BASE_URL}assets/tools/figma.png`,
     nama: "Figma",
     ket: "Design App",
     dad: "1100",
   },
 ];
 
-import Proyek1 from "/assets/proyek/proyek1.webp";
-import Proyek2 from "/assets/proyek/proyek2.webp";
-import Proyek3 from "/assets/proyek/proyek3.webp";
-import Proyek4 from "/assets/proyek/proyek4.webp";
-import Proyek5 from "/assets/proyek/proyek5.webp";
-import Proyek6 from "/assets/proyek/proyek6.webp";
+export const certificateGroups = [
+  {
+    id: "kompetensi",
+    title: "Sertifikat Kompetensi",
+    certificates: [
+      {
+        src: `${BASE_URL}assets/sertifikat1.jpg`,
+        title: "Junior Network Administrator",
+      },
+      {
+        src: `${BASE_URL}assets/sertifikat2.jpg`,
+        title: "Teknisi Komputer Muda",
+      },
+    ],
+  },
+  {
+    id: "lainnya",
+    title: "Sertifikat Lainnya",
+    certificates: [],
+  },
+];
 
 export const listProyek = [
   {
     id: 1,
-    gambar: Proyek1,
+    gambar: `${BASE_URL}assets/proyek/proyek1.webp`,
     nama: "",
     desk: "",
     tools: ["", "", "", ""],
@@ -116,7 +119,7 @@ export const listProyek = [
   },
   {
     id: 2,
-    gambar: Proyek2,
+    gambar: `${BASE_URL}assets/proyek/proyek2.webp`,
     nama: "Website Umkm Desa Japanan",
     desk: "Website UMKM Desa Japanan sebagai media informasi dan promosi usaha.",
     tools: ["", "", "", "", "", ""],
@@ -124,7 +127,7 @@ export const listProyek = [
   },
   {
     id: 3,
-    gambar: Proyek3,
+    gambar: `${BASE_URL}assets/proyek/proyek3.webp`,
     nama: "Website umkm mamayo",
     desk: "Website UMKM Mamayo untuk memperkenalkan usaha dan informasi produknya kepada pelanggan.",
     tools: ["", "", "", ""],
@@ -132,7 +135,7 @@ export const listProyek = [
   },
   {
     id: 4,
-    gambar: Proyek4,
+    gambar: `${BASE_URL}assets/proyek/proyek4.webp`,
     nama: "Sistem pendaftaran siswa baru",
     desk: "Sistem pendaftaran siswa baru untuk menyampaikan informasi penerimaan dan memudahkan calon siswa mendaftar secara online.",
     tools: ["", "", "", ""],
@@ -140,7 +143,7 @@ export const listProyek = [
   },
   {
     id: 5,
-    gambar: Proyek5,
+    gambar: `${BASE_URL}assets/proyek/proyek5.webp`,
     nama: "Sistem Informasi Yayasan Panti Asuhan Harapan Ibu",
     desk: "Sistem informasi untuk menyajikan profil dan kegiatan Yayasan Panti Asuhan Harapan Ibu.",
     tools: ["", "", "", ""],
@@ -148,7 +151,7 @@ export const listProyek = [
   },
   {
     id: 6,
-    gambar: Proyek6,
+    gambar: `${BASE_URL}assets/proyek/proyek6.webp`,
     nama: "Sistem e-antivirus",
     desk: "Sistem e-antivirus sebagai informasi pencatatan ruang server.",
     tools: ["", "", ""],
