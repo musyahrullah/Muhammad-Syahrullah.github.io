@@ -119,7 +119,10 @@ export const listProyek = [
   // },
   {
     id: 2,
-    gambar: `${BASE_URL}assets/proyek/proyek2.webp`,
+    gambar: [
+      `${BASE_URL}assets/Website Umkm Desa Japanan.png`,
+      `${BASE_URL}assets/Website Umkm Desa Japanan-2.png`,
+    ],
     nama: "Website Umkm Desa Japanan",
     desk: "Website UMKM Desa Japanan sebagai media informasi dan promosi usaha.",
     //tools: [],
@@ -127,7 +130,10 @@ export const listProyek = [
   },
   {
     id: 3,
-    gambar: `${BASE_URL}assets/proyek/proyek3.webp`,
+    gambar: [
+      `${BASE_URL}assets/Website umkm mamayo.png`,
+      `${BASE_URL}assets/Website umkm mamayo-2.png`,
+    ],
     nama: "Website umkm mamayo",
     desk: "Website UMKM Mamayo untuk memperkenalkan usaha dan informasi produknya kepada pelanggan.",
     //tools: ["", "", "", ""],
@@ -135,7 +141,10 @@ export const listProyek = [
   },
   {
     id: 4,
-    gambar: `${BASE_URL}assets/proyek/proyek4.webp`,
+    gambar: [
+      `${BASE_URL}assets/Sistem pendaftaran siswa baru.png`,
+      `${BASE_URL}assets/Sistem pendaftaran siswa baru-2.png`,
+    ],
     nama: "Sistem pendaftaran siswa baru",
     desk: "Sistem pendaftaran siswa baru untuk menyampaikan informasi penerimaan dan memudahkan calon siswa mendaftar secara online.",
     //tools: ["", "", "", ""],
@@ -143,7 +152,10 @@ export const listProyek = [
   },
   {
     id: 5,
-    gambar: `${BASE_URL}assets/proyek/proyek5.webp`,
+    gambar: [
+      `${BASE_URL}assets/Sistem Informasi Yayasan Panti Asuhan Harapan Ibu.png`,
+      `${BASE_URL}assets/Sistem Informasi Yayasan Panti Asuhan Harapan Ibu-2.jpg`,
+    ],
     nama: "Sistem Informasi Yayasan Panti Asuhan Harapan Ibu",
     desk: "Sistem informasi untuk menyajikan profil dan kegiatan Yayasan Panti Asuhan Harapan Ibu.",
     /*tools: ["", "", "", ""],*/
@@ -151,7 +163,10 @@ export const listProyek = [
   },
   {
     id: 6,
-    gambar: `${BASE_URL}assets/proyek/proyek6.webp`,
+    gambar: [
+      `${BASE_URL}assets/Sistem e-antivirus.png`,
+      `${BASE_URL}assets/Sistem e-antivirus-2.png`,
+    ],
     nama: "Sistem e-antivirus",
     desk: "Sistem e-antivirus sebagai informasi pencatatan ruang server.",
     /*tools: ["", "", ""],*/

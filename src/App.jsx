@@ -439,6 +439,16 @@ function App() {
                       key={proyek.id}
                       className="overflow-hidden rounded-3xl border border-white/8 bg-white/[0.035]"
                     >
+                      <div className="grid grid-cols-2 gap-2 p-3">
+                        {proyek.gambar.map((gambar, index) => (
+                          <img
+                            key={gambar}
+                            src={gambar}
+                            alt={`${proyek.nama} - foto ${index + 1}`}
+                            className="aspect-video w-full rounded-2xl object-cover"
+                          />
+                        ))}
+                      </div>
                       <div className="p-6 sm:p-7">
                         <h3 className="text-xl font-bold">{proyek.nama}</h3>
                         <p className="mt-3 leading-7 text-zinc-400">
