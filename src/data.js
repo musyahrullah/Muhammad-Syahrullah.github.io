@@ -121,7 +121,7 @@ export const listProyek = [
     id: 2,
     gambar: [
       `${BASE_URL}assets/Website Umkm Desa Japanan.png`,
-      `${BASE_URL}assets/Website Umkm Desa Japanan-2.png`,
+      `${BASE_URL}assets/Website Umkm Desa Japanan-2.jpg`,
     ],
     nama: "Website Umkm Desa Japanan",
     desk: "Website UMKM Desa Japanan sebagai media informasi dan promosi usaha.",
@@ -142,7 +142,7 @@ export const listProyek = [
   {
     id: 4,
     gambar: [
-      `${BASE_URL}assets/Sistem pendaftaran siswa baru.png`,
+      `${BASE_URL}assets/Sistem pendaftaran siswa baru.jpg`,
       `${BASE_URL}assets/Sistem pendaftaran siswa baru-2.png`,
     ],
     nama: "Sistem pendaftaran siswa baru",
@@ -153,7 +153,7 @@ export const listProyek = [
   {
     id: 5,
     gambar: [
-      `${BASE_URL}assets/Sistem Informasi Yayasan Panti Asuhan Harapan Ibu.png`,
+      `${BASE_URL}assets/Sistem Informasi Yayasan Panti Asuhan Harapan Ibu.jpg`,
       `${BASE_URL}assets/Sistem Informasi Yayasan Panti Asuhan Harapan Ibu-2.jpg`,
     ],
     nama: "Sistem Informasi Yayasan Panti Asuhan Harapan Ibu",
@@ -164,8 +164,8 @@ export const listProyek = [
   {
     id: 6,
     gambar: [
-      `${BASE_URL}assets/Sistem e-antivirus.png`,
-      `${BASE_URL}assets/Sistem e-antivirus-2.png`,
+      `${BASE_URL}assets/Sistem e-antivirus.jpg`,
+      `${BASE_URL}assets/Sistem e-antivirus-2.jpg`,
     ],
     nama: "Sistem e-antivirus",
     desk: "Sistem e-antivirus sebagai informasi pencatatan ruang server.",
