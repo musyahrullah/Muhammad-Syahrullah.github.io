@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Image, { listProyek, listTools } from "./data";
 import Navbar from "./components/Navbar";
 
@@ -82,6 +82,85 @@ const ContactIcon = ({ type }) => {
     </svg>
   );
 };
+
+function ProjectImageCarousel({ proyek }) {
+  const carouselRef = useRef(null);
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  const scrollToImage = (index) => {
+    const carousel = carouselRef.current;
+    if (!carousel) return;
+
+    carousel.scrollTo({
+      left: carousel.clientWidth * index,
+      behavior: "smooth",
+    });
+    setActiveIndex(index);
+  };
+
+  return (
+    <div className="p-3">
+      <div
+        ref={carouselRef}
+        className="project-carousel flex overflow-x-auto rounded-2xl snap-x snap-mandatory"
+        onScroll={(event) => {
+          const carousel = event.currentTarget;
+          setActiveIndex(Math.round(carousel.scrollLeft / carousel.clientWidth));
+        }}
+      >
+        {proyek.gambar.map((gambar, index) => (
+          <div key={gambar} className="w-full shrink-0 snap-center">
+            <img
+              src={gambar}
+              alt={`${proyek.nama} - foto ${index + 1}`}
+              className="aspect-video w-full rounded-2xl bg-black/20 object-contain"
+            />
+          </div>
+        ))}
+      </div>
+      {proyek.gambar.length > 1 && (
+        <div className="mt-3 flex items-center justify-center gap-3">
+          <button
+            type="button"
+            aria-label="Gambar sebelumnya"
+            onClick={() => scrollToImage(Math.max(activeIndex - 1, 0))}
+            disabled={activeIndex === 0}
+            className="rounded-full border border-white/10 px-3 py-1 text-zinc-300 transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            &larr;
+          </button>
+          <div className="flex items-center gap-2">
+            {proyek.gambar.map((gambar, index) => (
+              <button
+                key={gambar}
+                type="button"
+                aria-label={`Lihat gambar ${index + 1}`}
+                aria-current={activeIndex === index ? "true" : undefined}
+                onClick={() => scrollToImage(index)}
+                className={`h-2 rounded-full transition-all ${
+                  activeIndex === index
+                    ? "w-5 bg-violet-400"
+                    : "w-2 bg-white/30 hover:bg-white/60"
+                }`}
+              />
+            ))}
+          </div>
+          <button
+            type="button"
+            aria-label="Gambar berikutnya"
+            onClick={() =>
+              scrollToImage(Math.min(activeIndex + 1, proyek.gambar.length - 1))
+            }
+            disabled={activeIndex === proyek.gambar.length - 1}
+            className="rounded-full border border-white/10 px-3 py-1 text-zinc-300 transition hover:bg-white/10 disabled:cursor-not-allowed disabled:opacity-40"
+          >
+            &rarr;
+          </button>
+        </div>
+      )}
+    </div>
+  );
+}
 
 function App() {
   const [currentPage, setCurrentPage] = useState(getCurrentPage);
@@ -439,16 +518,7 @@ function App() {
                       key={proyek.id}
                       className="overflow-hidden rounded-3xl border border-white/8 bg-white/[0.035]"
                     >
-                      <div className="grid grid-cols-2 gap-2 p-3">
-                        {proyek.gambar.map((gambar, index) => (
-                          <img
-                            key={gambar}
-                            src={gambar}
-                            alt={`${proyek.nama} - foto ${index + 1}`}
-                            className="aspect-video w-full rounded-2xl object-cover"
-                          />
-                        ))}
-                      </div>
+                      <ProjectImageCarousel proyek={proyek} />
                       <div className="p-6 sm:p-7">
                         <h3 className="text-xl font-bold">{proyek.nama}</h3>
                         <p className="mt-3 leading-7 text-zinc-400">
