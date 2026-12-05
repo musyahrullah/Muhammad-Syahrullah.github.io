@@ -105,7 +105,9 @@ function ProjectImageCarousel({ proyek }) {
         className="project-carousel flex overflow-x-auto rounded-2xl snap-x snap-mandatory"
         onScroll={(event) => {
           const carousel = event.currentTarget;
-          setActiveIndex(Math.round(carousel.scrollLeft / carousel.clientWidth));
+          setActiveIndex(
+            Math.round(carousel.scrollLeft / carousel.clientWidth),
+          );
         }}
       >
         {proyek.gambar.map((gambar, index) => (
@@ -217,8 +219,8 @@ function App() {
                   <p className="mt-7 max-w-xl text-base leading-8 text-zinc-400 sm:text-lg">
                     Mempunyai ketertarikan dalam bidang Programming dan
                     Designer, terutama pada pembuatan Website dan Desain seperti
-                    Poster, Pamflet serta Banner. Ketertarikan ini sudah
-                    berlangsung lebih dari 5 tahun.
+                    Sistem Informasi, Pamflet serta Banner. Ketertarikan ini
+                    sudah berlangsung dalam beberapa tahun.
                   </p>
                   <div className="mt-9 flex flex-wrap gap-4">
                     <a
@@ -466,7 +468,7 @@ function App() {
                                 "Merancang dan membangun Sistem Manajemen PKL Dinas Kesehatan Jawa Timur",
                             },
                             {
-                              periode: "September 2024 – Januari 2025",
+                              periode: "September 2023 – Januari 2024",
                               tempat: "Dinas Kominfo Kabupaten Kediri",
                               posisi: "Bidang Aptika",
                               deskripsi:
@@ -509,7 +511,7 @@ function App() {
                     Portfolio
                   </p>
                   <h2 className="text-4xl font-bold sm:text-5xl">
-                    Proyek pilihan
+                    Proyek Saya
                   </h2>
                 </div>
                 <div className="grid gap-6 md:grid-cols-2">
