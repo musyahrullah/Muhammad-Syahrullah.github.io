@@ -654,7 +654,7 @@ function App() {
                       {
                         type: "website",
                         title: "Website",
-                        href: "https://musyahrullah.github.io/Muhammad-Syahrullah.github.io",
+                        href: "https://musyahrullah.github.io/syahrullah.github.io/",
                         label: "musyahrullah.github.io",
                       },
                       {
